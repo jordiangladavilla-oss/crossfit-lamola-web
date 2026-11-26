@@ -1,6 +1,6 @@
 // Font única de la graella setmanal de classes. Es renderitza al build (SSR estàtic) a /horari ×3
 // perquè Google i els assistents d'IA la vegin al HTML; el JS del client només filtra i marca "avui".
-// Dades exactes del box (horari octubre 2026, divendres revisat 26/10: WOD 8:00 i 18:30, 10:30 open, sense Hybrid; classe OPOS d'opositors dl/dc/dv 12:30 des del 19/10).
+// Dades exactes del box (horari revisat 26/11/2026 des de la graella del box: Hybrid dl 8:00, dm 10:30, dc 18:30; Abs dj 10:30; Bodyweight Lab Base dl/dc, Advance dm; classe OPOS dl/dc/dv 12:30).
 // Per editar l'horari: només aquest fitxer.
 
 export type Lang = 'ca' | 'es' | 'en';
@@ -10,9 +10,9 @@ export type Slot = [time: string, classes: string[]];
 export const SCHEDULE: Slot[][] = [
   [ // Dilluns
     ['07:00-08:00', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
-    ['08:00-09:00', ['OPEN', 'OPEN EXTERIOR']],
+    ['08:00-09:00', ['HYBRID CLUB', 'OPEN', 'OPEN EXTERIOR']],
     ['09:30-10:30', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
-    ['10:30-11:30', ['HYBRID CLUB', 'OPEN', 'OPEN EXTERIOR']],
+    ['10:30-11:30', ['OPEN', 'OPEN EXTERIOR']],
     ['11:30-12:30', ['OPEN', 'OPEN EXTERIOR']],
     ['12:30-13:30', ['OPOS', 'OPEN', 'OPEN EXTERIOR']],
     ['13:30-14:30', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
@@ -20,19 +20,19 @@ export const SCHEDULE: Slot[][] = [
     ['16:00-17:30', ['THE PROGRAM', 'OPEN', 'OPEN EXTERIOR']],
     ['17:30-18:30', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
     ['18:30-19:30', ['HYBRID CLUB', 'LA MOLA WEIGHTLIFTING', 'OPEN', 'OPEN EXTERIOR']],
-    ['19:30-20:30', ['WOD', 'BODYWEIGHT LAB', 'OPEN', 'OPEN EXTERIOR']],
+    ['19:30-20:30', ['WOD', 'BODYWEIGHT LAB BASE', 'OPEN', 'OPEN EXTERIOR']],
     ['20:30-21:30', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
   ],
   [ // Dimarts
     ['07:00-08:00', ['STRENGTH CLUB - POWERLIFTING', 'OPEN', 'OPEN EXTERIOR']],
-    ['08:00-09:00', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
+    ['08:00-09:00', ['OPEN', 'OPEN EXTERIOR']],
     ['09:30-10:30', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
-    ['10:30-11:30', ['OPEN', 'OPEN EXTERIOR']],
+    ['10:30-11:30', ['HYBRID CLUB', 'OPEN', 'OPEN EXTERIOR']],
     ['11:30-13:30', ['OPEN', 'OPEN EXTERIOR']],
     ['13:30-14:30', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
     ['14:30-16:00', ['OPEN', 'OPEN EXTERIOR']],
     ['16:00-17:30', ['THE PROGRAM', 'OPEN', 'OPEN EXTERIOR']],
-    ['17:30-18:30', ['WOD', 'BODYWEIGHT LAB', 'OPEN', 'OPEN EXTERIOR']],
+    ['17:30-18:30', ['WOD', 'BODYWEIGHT LAB ADVANCE', 'OPEN', 'OPEN EXTERIOR']],
     ['18:30-19:30', ['WOD', 'STRENGTH CLUB - POWERLIFTING', 'OPEN', 'OPEN EXTERIOR']],
     ['19:30-20:30', ['HYBRID CLUB', 'OPEN', 'OPEN EXTERIOR']],
     ['20:30-21:30', ['STRENGTH CLUB - POWERLIFTING', 'OPEN', 'OPEN EXTERIOR']],
@@ -48,15 +48,15 @@ export const SCHEDULE: Slot[][] = [
     ['14:30-16:00', ['OPEN', 'OPEN EXTERIOR']],
     ['16:00-17:30', ['THE PROGRAM', 'OPEN', 'OPEN EXTERIOR']],
     ['17:30-18:30', ['WOD', 'LA MOLA WEIGHTLIFTING', 'OPEN', 'OPEN EXTERIOR']],
-    ['18:30-19:30', ['WOD', 'BODYWEIGHT LAB', 'OPEN', 'OPEN EXTERIOR']],
+    ['18:30-19:30', ['HYBRID CLUB', 'BODYWEIGHT LAB BASE', 'OPEN', 'OPEN EXTERIOR']],
     ['19:30-20:30', ['WOD', 'ABS & CALS', 'OPEN', 'OPEN EXTERIOR']],
     ['20:30-21:30', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
   ],
   [ // Dijous
     ['07:00-08:00', ['HYBRID CLUB', 'OPEN', 'OPEN EXTERIOR']],
-    ['08:00-09:00', ['ABS & CALS', 'OPEN', 'OPEN EXTERIOR']],
+    ['08:00-09:00', ['OPEN', 'OPEN EXTERIOR']],
     ['09:30-10:30', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
-    ['10:30-11:30', ['OPEN', 'OPEN EXTERIOR']],
+    ['10:30-11:30', ['ABS & CALS', 'OPEN', 'OPEN EXTERIOR']],
     ['11:30-13:30', ['OPEN', 'OPEN EXTERIOR']],
     ['13:30-14:30', ['WOD', 'OPEN', 'OPEN EXTERIOR']],
     ['14:30-16:00', ['OPEN', 'OPEN EXTERIOR']],
