@@ -1,3 +1,5 @@
+import { SITE } from './site.ts';
+
 export type EventCategory = 'activitat' | 'comp-ext' | 'seminari' | 'festa' | 'masterclass';
 
 export interface AgendaEvent {
@@ -20,6 +22,8 @@ export interface AgendaEvent {
   descEn?: string;
   // Imatge per Event schema (URL absoluta)
   image?: string;
+  // Lloc real per al JSON-LD quan NO és el box (competicions externes, sopars...). Sense venue = el box.
+  venue?: { name: string; locality: string; region: string; country?: string };
 }
 
 const AGENDA_REPO_RAW = 'https://raw.githubusercontent.com/jordiangladavilla-oss/lamola-tv-agenda2026/main/assets';
@@ -123,7 +127,8 @@ export const agendaEvents: AgendaEvent[] = [
     desc: 'Competició de referència nacional. Tres dies de CrossFit per parelles a Toledo.',
     descEs: 'Competición de referencia nacional. Tres días de CrossFit por parejas en Toledo.',
     descEn: 'National reference competition. Three days of CrossFit pairs in Toledo.',
-    image: `${AGENDA_REPO_RAW}/throwdown2026.jpeg`
+    image: `${AGENDA_REPO_RAW}/throwdown2026.jpeg`,
+    venue: { name: 'Consuegra', locality: 'Consuegra', region: 'Castilla-La Mancha' }
   },
   {
     id: 'summer-fest',
@@ -218,7 +223,8 @@ export const agendaEvents: AgendaEvent[] = [
     desc: 'La gran cita final de temporada. Wodcelona és la competició internacional de referència a Barcelona.',
     descEs: 'La gran cita final de temporada. Wodcelona es la competición internacional de referencia en Barcelona.',
     descEn: 'The big season finale. Wodcelona is the international reference competition in Barcelona.',
-    image: `${AGENDA_REPO_RAW}/WODCELONA.JPG`
+    image: `${AGENDA_REPO_RAW}/WODCELONA.JPG`,
+    venue: { name: 'Wodcelona', locality: 'Barcelona', region: 'Catalunya' }
   },
   {
     id: 'sim-fitrace-2',
@@ -298,7 +304,8 @@ export const agendaEvents: AgendaEvent[] = [
     desc: "Leapmotor HYROX Barcelona arriba del 12 al 15 de novembre amb quatre dies d'adrenalina i competició intensa.",
     descEs: 'Leapmotor HYROX Barcelona llega del 12 al 15 de noviembre con cuatro días de adrenalina y competición intensa.',
     descEn: 'Leapmotor HYROX Barcelona arrives from November 12 to 15 with four days of adrenaline and intense competition.',
-    image: `${AGENDA_REPO_RAW}/hyrox-bcn.jpg`
+    image: `${AGENDA_REPO_RAW}/hyrox-bcn.jpg`,
+    venue: { name: 'Fira Gran Via', locality: "L'Hospitalet de Llobregat", region: 'Catalunya' }
   },
   {
     id: 'fcl-costa-brava',
@@ -314,7 +321,8 @@ export const agendaEvents: AgendaEvent[] = [
     desc: "Competició exterior de tardor. Dos dies d'esport i comunitat.",
     descEs: 'Competición exterior de otoño. Dos días de deporte y comunidad.',
     descEn: 'Autumn outdoor competition. Two days of sport and community.',
-    image: `${AGENDA_REPO_RAW}/evento-costa-brava-fitness-01.jpg`
+    image: `${AGENDA_REPO_RAW}/evento-costa-brava-fitness-01.jpg`,
+    venue: { name: 'Camping La Ballena Alegre', locality: 'Sant Pere Pescador', region: 'Catalunya' }
   },
   {
     id: 'fitrace-costa-brava',
@@ -330,7 +338,8 @@ export const agendaEvents: AgendaEvent[] = [
     desc: "Cursa d'obstacles i fitness a la Costa Brava. Inscripcions obertes.",
     descEs: 'Carrera de obstáculos y fitness en la Costa Brava. Inscripciones abiertas.',
     descEn: 'Obstacle and fitness race on the Costa Brava. Registration open.',
-    image: `${AGENDA_REPO_RAW}/run%20by%20the%20beach.jpeg`
+    image: `${AGENDA_REPO_RAW}/run%20by%20the%20beach.jpeg`,
+    venue: { name: 'Fit Race Costa Brava', locality: 'Costa Brava', region: 'Catalunya' }
   },
   {
     id: 'basque-txapelketa',
@@ -346,7 +355,8 @@ export const agendaEvents: AgendaEvent[] = [
     desc: "Tres dies de competició al País Basc. Una de les cites més importants del calendari de tardor.",
     descEs: 'Tres días de competición en el País Vasco. Una de las citas más importantes del calendario de otoño.',
     descEn: 'Three days of competition in the Basque Country. One of the most important dates on the autumn calendar.',
-    image: `${AGENDA_REPO_RAW}/BASQUE-TXAPELKETA.jpg`
+    image: `${AGENDA_REPO_RAW}/BASQUE-TXAPELKETA.jpg`,
+    venue: { name: 'Basque Txapelketa', locality: 'Bilbao', region: 'País Vasco' }
   },
   {
     id: 'por-ellas-throwdown',
@@ -362,7 +372,8 @@ export const agendaEvents: AgendaEvent[] = [
     desc: 'Throwdown a Blanes, Costa Brava. Dos dies de competició i comunitat.',
     descEs: 'Throwdown en Blanes, Costa Brava. Dos días de competición y comunidad.',
     descEn: 'Throwdown in Blanes, Costa Brava. Two days of competition and community.',
-    image: `${AGENDA_REPO_RAW}/porellas.png`
+    image: `${AGENDA_REPO_RAW}/porellas.png`,
+    venue: { name: 'Por Ellas Throwdown', locality: 'Blanes', region: 'Catalunya' }
   },
   {
     id: 'second-hand-market',
@@ -410,7 +421,8 @@ export const agendaEvents: AgendaEvent[] = [
     desc: 'El sopar de Nadal de la comunitat, a Cal Reig (Terrassa). Sala reservada, còctel a peu dret i tota la beguda inclosa. 45 €.',
     descEs: 'La cena de Navidad de la comunidad, en Cal Reig (Terrassa). Sala reservada, cóctel de pie y toda la bebida incluida. 45 €.',
     descEn: 'The community Christmas dinner at Cal Reig (Terrassa). Private room, standing cocktail and all drinks included. 45 €.',
-    image: `${AGENDA_REPO_RAW}/sopar-nadal.jpeg`
+    image: `${AGENDA_REPO_RAW}/sopar-nadal.jpeg`,
+    venue: { name: 'Cal Reig', locality: 'Terrassa', region: 'Catalunya' }
   },
   {
     id: '12-days-christmas',
@@ -459,7 +471,8 @@ export const agendaEvents: AgendaEvent[] = [
     desc: "Tres dies de competició per equips a la Vall d'Hebron, Barcelona. Inscripcions obertes fins al dilluns 4 de gener.",
     descEs: 'Tres días de competición por equipos en la Vall d’Hebron, Barcelona. Inscripciones abiertas hasta el lunes 4 de enero.',
     descEn: "Three days of team competition at Vall d'Hebron, Barcelona. Registration open until Monday 4 January.",
-    image: `${AGENDA_REPO_RAW}/FclFestivalbcn.png`
+    image: `${AGENDA_REPO_RAW}/FclFestivalbcn.png`,
+    venue: { name: "Olímpics Vall d'Hebron", locality: 'Barcelona', region: 'Catalunya' }
   },
   {
     id: 'open-27-1',
@@ -523,7 +536,8 @@ export const agendaEvents: AgendaEvent[] = [
     desc: 'Competició en parelles a IFEMA Madrid. Dos dies de competició.',
     descEs: 'Competición por parejas en IFEMA Madrid. Dos días de competición.',
     descEn: 'Pairs competition at IFEMA Madrid. Two days of competition.',
-    image: `${AGENDA_REPO_RAW}/AthxMadrid.png`
+    image: `${AGENDA_REPO_RAW}/AthxMadrid.png`,
+    venue: { name: 'IFEMA Madrid', locality: 'Madrid', region: 'Comunidad de Madrid' }
   }
 ];
 
@@ -651,6 +665,23 @@ export function getPastEventsByMonth(lang: Lang = 'ca'): Map<string, AgendaEvent
     months.get(monthLabel)!.push(event);
   }
   return months;
+}
+
+// location del JSON-LD (SportsEvent). Sense venue: adreça completa del box.
+export function eventSchemaLocation(e: Pick<AgendaEvent, 'venue'>) {
+  if (e.venue) {
+    return {
+      '@type': 'Place',
+      name: e.venue.name,
+      address: { '@type': 'PostalAddress', addressLocality: e.venue.locality, addressRegion: e.venue.region, addressCountry: e.venue.country || 'ES' },
+    };
+  }
+  const a = SITE.address;
+  return {
+    '@type': 'Place',
+    name: SITE.name,
+    address: { '@type': 'PostalAddress', streetAddress: a.street, postalCode: a.postalCode, addressLocality: a.city, addressRegion: a.region, addressCountry: a.country },
+  };
 }
 
 export function getFeaturedEvent(): AgendaEvent | undefined {

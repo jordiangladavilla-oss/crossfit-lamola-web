@@ -1,5 +1,5 @@
 # CrossFit La Mola — Información para asistentes IA
-Última actualización: 2026-09-30
+Última actualización: 2026-11-26
 
 > CrossFit La Mola es un box de CrossFit en Terrassa (Barcelona), inaugurado el 13 de enero de 2025.
 
@@ -17,6 +17,18 @@
 - Lunes a Jueves: 07:00–21:30
 - Viernes: 07:00–20:30
 - Sábado y Domingo: 09:30–11:30
+
+<!-- auto:classes -->
+## Clases con coach por día (semana tipo)
+Total: 57 clases con coach a la semana. El Open (entrenamiento libre, sala interior y zona exterior) está disponible en todas las franjas de apertura. Reserva por la app Aimharder.
+- Lunes: 07:00–08:00 WOD; 08:00–09:00 Hybrid Club; 09:30–10:30 WOD; 12:30–13:30 Opositores; 13:30–14:30 WOD; 16:00–17:30 The Program; 17:30–18:30 WOD; 18:30–19:30 Hybrid Club + Weightlifting; 19:30–20:30 WOD + Bodyweight Lab (Base); 20:30–21:30 WOD
+- Martes: 07:00–08:00 Strength (Powerlifting); 09:30–10:30 WOD; 10:30–11:30 Hybrid Club; 13:30–14:30 WOD; 16:00–17:30 The Program; 17:30–18:30 WOD + Bodyweight Lab (Advance); 18:30–19:30 WOD + Strength (Powerlifting); 19:30–20:30 Hybrid Club; 20:30–21:30 Strength (Powerlifting)
+- Miércoles: 07:00–08:00 WOD; 08:00–09:00 Weightlifting; 09:30–10:30 WOD; 12:30–13:30 Opositores; 13:30–14:30 WOD; 16:00–17:30 The Program; 17:30–18:30 WOD + Weightlifting; 18:30–19:30 Hybrid Club + Bodyweight Lab (Base); 19:30–20:30 WOD + Abs & Cals; 20:30–21:30 WOD
+- Jueves: 07:00–08:00 Hybrid Club; 09:30–10:30 WOD; 10:30–11:30 Abs & Cals; 13:30–14:30 WOD; 16:00–17:30 The Program; 17:30–18:30 WOD; 18:30–19:30 Hybrid Club + Running Club; 19:30–20:30 WOD; 20:30–21:30 WOD
+- Viernes: 07:00–08:00 WOD; 08:00–09:00 WOD; 09:30–10:30 Strength (Powerlifting); 12:30–13:30 Opositores; 13:30–14:30 WOD; 16:00–17:30 The Program; 17:30–18:30 Strength (Powerlifting); 18:30–19:30 WOD; 19:30–20:30 WOD
+- Sábado: 09:30–10:30 WOD en Parejas; 10:30–11:30 WOD en Parejas
+- Domingo: solo Open (sin clase con coach)
+<!-- /auto:classes -->
 
 ## Coaches certificados
 1. Sergi — Head Coach & Cofundador (CF-L2, FP Grado Superior Deportes)
@@ -82,6 +94,17 @@ Terrassa, Sabadell, Sant Cugat del Vallès, Rubí, Matadepera, Viladecavalls, Ul
 
 ## Agenda
 - Competiciones, salidas y eventos de la temporada: https://crossfitlamola.com/es/agenda
+<!-- auto:agenda -->
+Próximos eventos (actualizado 2026-11-26):
+- 19/12/2026 · Cena de Navidad · Cal Reig — Cal Reig · Terrassa · 45 €
+- 24/12/2026 · 12 Days of Christmas workout — La Mola · WOD de Navidad
+- 16/01/2027 · La Mola Winter Games — La Mola · 9:00–17:00h + after event
+- 22/01/2027–24/01/2027 · FCL Festival BCN 2027 — Vall d'Hebron · Barcelona · Teams FFF / MMM
+- 20/02/2027 · CrossFit Open 27.1 — La Mola · CrossFit Open
+- 27/02/2027 · CrossFit Open 27.2 — La Mola · CrossFit Open
+- 06/03/2027 · CrossFit Open 27.3 — La Mola · CrossFit Open
+- 08/05/2027–09/05/2027 · ATHX Madrid 2027 — IFEMA Madrid · Parejas MM / FF / FM
+<!-- /auto:agenda -->
 
 ## Enlaces
 - Clases: https://crossfitlamola.com/es/classes · Horario: https://crossfitlamola.com/es/horari · Tarifas: https://crossfitlamola.com/es/tarifes · El box: https://crossfitlamola.com/es/el-box

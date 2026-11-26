@@ -19,6 +19,7 @@ import Footer from '../../components/Footer.astro'
       .legal-content a{ color:var(--accent-hi); text-decoration:underline;}
       .legal-content strong{ color:var(--bone); font-weight:500;}
       .legal-content table{ width:100%; border-collapse:collapse; margin:20px 0 32px; font-family:var(--f-serif); font-size:15px;}
+    @media(max-width:640px){ .legal-content table{ display:block; overflow-x:auto; } }
       .legal-content th, .legal-content td{ text-align:left; padding:12px; border-bottom:1px solid var(--line);}
       .legal-content th{ font-family:var(--f-mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted);}
       .legal-content td{ color:var(--bone-2);}
