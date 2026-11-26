@@ -362,7 +362,7 @@ export const agendaEvents: AgendaEvent[] = [
     desc: 'Throwdown a Blanes, Costa Brava. Dos dies de competició i comunitat.',
     descEs: 'Throwdown en Blanes, Costa Brava. Dos días de competición y comunidad.',
     descEn: 'Throwdown in Blanes, Costa Brava. Two days of competition and community.',
-    image: `${AGENDA_REPO_RAW}/evento-costa-brava-fitness-02.jpg`
+    image: `${AGENDA_REPO_RAW}/porellas.png`
   },
   {
     id: 'second-hand-market',
@@ -378,7 +378,7 @@ export const agendaEvents: AgendaEvent[] = [
     desc: 'Mercat de segona mà al box. Roba i material esportiu que ja no fas servir, amb una segona vida.',
     descEs: 'Mercado de segunda mano en el box. Ropa y material deportivo que ya no usas, con una segunda vida.',
     descEn: 'Second-hand market at the box. Clothes and training gear you no longer use, given a second life.',
-    image: `${AGENDA_REPO_RAW}/community-1.jpg`
+    image: `${AGENDA_REPO_RAW}/market.jpeg`
   },
   {
     id: 'sim-bombers',
@@ -394,7 +394,39 @@ export const agendaEvents: AgendaEvent[] = [
     desc: 'Simulacre complet i cronometrat del circuit de la prova física de Bombers. Per a opositors i per a qui vulgui posar-se a prova. Drop-in per a no socis: 20 €.',
     descEs: 'Simulacro completo y cronometrado del circuito de la prueba física de Bomberos. Para opositores y para quien quiera ponerse a prueba. Drop-in para no socios: 20 €.',
     descEn: 'Full timed simulation of the firefighter physical test circuit. For candidates and anyone who wants to test themselves. Non-member drop-in: 20 €.',
-    image: `${AGENDA_REPO_RAW}/class-wod.jpg`
+    image: `${AGENDA_REPO_RAW}/community-1.jpg`
+  },
+  {
+    id: 'sopar-nadal',
+    start: '2026-12-19',
+    end: '2026-12-19',
+    cat: 'festa',
+    name: 'Sopar de Nadal · Cal Reig',
+    nameEs: 'Cena de Navidad · Cal Reig',
+    nameEn: 'Christmas Dinner · Cal Reig',
+    place: 'Cal Reig · Terrassa · 45 €',
+    placeEs: 'Cal Reig · Terrassa · 45 €',
+    placeEn: 'Cal Reig · Terrassa · 45 €',
+    desc: 'El sopar de Nadal de la comunitat, a Cal Reig (Terrassa). Sala reservada, còctel a peu dret i tota la beguda inclosa. 45 €.',
+    descEs: 'La cena de Navidad de la comunidad, en Cal Reig (Terrassa). Sala reservada, cóctel de pie y toda la bebida incluida. 45 €.',
+    descEn: 'The community Christmas dinner at Cal Reig (Terrassa). Private room, standing cocktail and all drinks included. 45 €.',
+    image: `${AGENDA_REPO_RAW}/sopar-nadal.jpeg`
+  },
+  {
+    id: '12-days-christmas',
+    start: '2026-12-24',
+    end: '2026-12-24',
+    cat: 'activitat',
+    name: '12 Days of Christmas workout',
+    nameEs: '12 Days of Christmas workout',
+    nameEn: '12 Days of Christmas workout',
+    place: 'La Mola · WOD de Nadal',
+    placeEs: 'La Mola · WOD de Navidad',
+    placeEn: 'La Mola · Christmas WOD',
+    desc: "El WOD clàssic de Nadal. Dotze exercicis que s'acumulen com la cançó: cada ronda hi afegeixes el següent.",
+    descEs: 'El WOD clásico de Navidad. Doce ejercicios que se acumulan como la canción: cada ronda añades el siguiente.',
+    descEn: 'The classic Christmas WOD. Twelve movements that build up like the song: each round adds the next one.',
+    image: `${AGENDA_REPO_RAW}/christmas-wod.jpg`
   },
   {
     id: 'winter-games',
@@ -411,7 +443,87 @@ export const agendaEvents: AgendaEvent[] = [
     desc: "La competició d'hivern del box. Categories Open, Intermediate i RX en equips MM, FM i FF. De 9:00 a 17:00h, i after event.",
     descEs: 'La competición de invierno del box. Categorías Open, Intermediate y RX en equipos MM, FM y FF. De 9:00 a 17:00h, y after event.',
     descEn: 'The box winter competition. Open, Intermediate and RX categories in MM, FM and FF teams. From 9:00 to 17:00h, plus after event.',
-    image: `${AGENDA_REPO_RAW}/hero-still.jpg`
+    image: `${AGENDA_REPO_RAW}/wintergames.jpeg`
+  },
+  {
+    id: 'fcl-festival-bcn-2027',
+    start: '2027-01-22',
+    end: '2027-01-24',
+    cat: 'comp-ext',
+    name: 'FCL Festival BCN 2027',
+    nameEs: 'FCL Festival BCN 2027',
+    nameEn: 'FCL Festival BCN 2027',
+    place: "Vall d'Hebron · Barcelona · Teams FFF / MMM",
+    placeEs: "Vall d'Hebron · Barcelona · Teams FFF / MMM",
+    placeEn: "Vall d'Hebron · Barcelona · Teams FFF / MMM",
+    desc: "Tres dies de competició per equips a la Vall d'Hebron, Barcelona. Inscripcions obertes fins al dilluns 4 de gener.",
+    descEs: 'Tres días de competición por equipos en la Vall d’Hebron, Barcelona. Inscripciones abiertas hasta el lunes 4 de enero.',
+    descEn: "Three days of team competition at Vall d'Hebron, Barcelona. Registration open until Monday 4 January.",
+    image: `${AGENDA_REPO_RAW}/FclFestivalbcn.png`
+  },
+  {
+    id: 'open-27-1',
+    start: '2027-02-20',
+    end: '2027-02-20',
+    cat: 'activitat',
+    name: 'CrossFit Open 27.1',
+    nameEs: 'CrossFit Open 27.1',
+    nameEn: 'CrossFit Open 27.1',
+    place: 'La Mola · CrossFit Open',
+    placeEs: 'La Mola · CrossFit Open',
+    placeEn: 'La Mola · CrossFit Open',
+    desc: "Arrenca l'Open 2027. Primer workout al box, amb tota la comunitat animant.",
+    descEs: 'Arranca el Open 2027. Primer workout en el box, con toda la comunidad animando.',
+    descEn: 'The 2027 Open kicks off. First workout at the box, with the whole community cheering.',
+    image: `${AGENDA_REPO_RAW}/Open2027.png`
+  },
+  {
+    id: 'open-27-2',
+    start: '2027-02-27',
+    end: '2027-02-27',
+    cat: 'activitat',
+    name: 'CrossFit Open 27.2',
+    nameEs: 'CrossFit Open 27.2',
+    nameEn: 'CrossFit Open 27.2',
+    place: 'La Mola · CrossFit Open',
+    placeEs: 'La Mola · CrossFit Open',
+    placeEn: 'La Mola · CrossFit Open',
+    desc: "Segon workout de l'Open 2027 al box, amb tota la comunitat animant.",
+    descEs: 'Segundo workout del Open 2027 en el box, con toda la comunidad animando.',
+    descEn: 'Second workout of the 2027 Open at the box, with the whole community cheering.',
+    image: `${AGENDA_REPO_RAW}/Open2027.png`
+  },
+  {
+    id: 'open-27-3',
+    start: '2027-03-06',
+    end: '2027-03-06',
+    cat: 'activitat',
+    name: 'CrossFit Open 27.3',
+    nameEs: 'CrossFit Open 27.3',
+    nameEn: 'CrossFit Open 27.3',
+    place: 'La Mola · CrossFit Open',
+    placeEs: 'La Mola · CrossFit Open',
+    placeEn: 'La Mola · CrossFit Open',
+    desc: "Últim workout de l'Open 2027 al box. Tanquem l'Open amb tota la comunitat animant.",
+    descEs: 'Último workout del Open 2027 en el box. Cerramos el Open con toda la comunidad animando.',
+    descEn: 'Final workout of the 2027 Open at the box. We close the Open with the whole community cheering.',
+    image: `${AGENDA_REPO_RAW}/Open2027.png`
+  },
+  {
+    id: 'athx-madrid-2027',
+    start: '2027-05-08',
+    end: '2027-05-09',
+    cat: 'comp-ext',
+    name: 'ATHX Madrid 2027',
+    nameEs: 'ATHX Madrid 2027',
+    nameEn: 'ATHX Madrid 2027',
+    place: 'IFEMA Madrid · Parelles MM / FF / FM',
+    placeEs: 'IFEMA Madrid · Parejas MM / FF / FM',
+    placeEn: 'IFEMA Madrid · Pairs MM / FF / FM',
+    desc: 'Competició en parelles a IFEMA Madrid. Dos dies de competició.',
+    descEs: 'Competición por parejas en IFEMA Madrid. Dos días de competición.',
+    descEn: 'Pairs competition at IFEMA Madrid. Two days of competition.',
+    image: `${AGENDA_REPO_RAW}/AthxMadrid.png`
   }
 ];
 
