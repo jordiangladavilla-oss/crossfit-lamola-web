@@ -447,12 +447,12 @@ export const agendaEvents: AgendaEvent[] = [
     name: "LSTrials",
     nameEs: "LSTrials",
     nameEn: "LSTrials",
-    place: "14–16 de desembre",
-    placeEs: "14–16 de diciembre",
-    placeEn: "14–16 December",
-    desc: "LSTrials, del dilluns 14 al dimecres 16 de desembre.",
-    descEs: "LSTrials, del lunes 14 al miércoles 16 de diciembre.",
-    descEn: "LSTrials, from Monday 14 to Wednesday 16 December.",
+    place: "Online · Es pot fer al box",
+    placeEs: "Online · Se puede hacer en el box",
+    placeEn: "Online · Can be done at the box",
+    desc: "Competició online: et graves fent els WODs. Els pots fer al box, del dilluns 14 al dimecres 16 de desembre.",
+    descEs: "Competición online: te grabas haciendo los WODs. Puedes hacerlos en el box, del lunes 14 al miércoles 16 de diciembre.",
+    descEn: "Online competition: you film yourself doing the WODs. You can do them at the box, from Monday 14 to Wednesday 16 December.",
     image: `${AGENDA_REPO_RAW}/upcoming-desembre.png`
   },
   {
