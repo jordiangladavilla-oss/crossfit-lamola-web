@@ -1,5 +1,5 @@
 # CrossFit La Mola — Information for AI assistants
-Last updated: 2026-11-26
+Last updated: 2026-12-15
 
 > CrossFit La Mola is a CrossFit box in Terrassa (Barcelona), opened January 13, 2025.
 
@@ -95,15 +95,19 @@ Terrassa, Sabadell, Sant Cugat del Vallès, Rubí, Matadepera, Viladecavalls, Ul
 ## Calendar
 - Competitions, outings and events of the season: https://crossfitlamola.com/en/agenda
 <!-- auto:agenda -->
-Upcoming events (updated 2026-11-26):
+Upcoming events (updated 2026-12-15):
+- 01/12/2026–24/12/2026 · The Advent Challenge — La Mola · Until 24 December
+- 14/12/2026–16/12/2026 · LSTrials — 14–16 December
 - 19/12/2026 · Christmas Dinner · Cal Reig — Cal Reig · Terrassa · 45 €
-- 24/12/2026 · 12 Days of Christmas workout — La Mola · Christmas WOD
+- 24/12/2026 · WOD del Tió — La Mola · Christmas Eve
+- 25/12/2026 · 12 Days of Christmas workout — La Mola · Christmas WOD
+- 26/12/2026 · Mega WOD · All I Want Are Canelons — La Mola · Boxing Day
+- 31/12/2026 · The Last WOD — La Mola · Last WOD of 2026
 - 16/01/2027 · La Mola Winter Games — La Mola · 9:00–17:00h + after event
 - 22/01/2027–24/01/2027 · FCL Festival BCN 2027 — Vall d'Hebron · Barcelona · Teams FFF / MMM
 - 20/02/2027 · CrossFit Open 27.1 — La Mola · CrossFit Open
 - 27/02/2027 · CrossFit Open 27.2 — La Mola · CrossFit Open
 - 06/03/2027 · CrossFit Open 27.3 — La Mola · CrossFit Open
-- 08/05/2027–09/05/2027 · ATHX Madrid 2027 — IFEMA Madrid · Pairs MM / FF / FM
 <!-- /auto:agenda -->
 
 ## Links
